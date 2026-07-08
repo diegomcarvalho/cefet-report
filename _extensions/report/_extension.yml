@@ -1,0 +1,62 @@
+title: Cefet RJ Relatório
+author: Diego Carvalho
+report: "Relatório de"
+version: 1.0.0
+quarto-required: ">= 1.4.0"
+contributes:
+  formats:
+    common:
+      lang: pt-BR
+    pdf:
+      keep-tex: true
+      documentclass: article
+      papersize: a4
+      fontsize: 11pt
+      date: today
+      date-format: "D MMMM YYYY"
+      toc: false
+      pdf-engine: lualatex
+      pdf-standard: a-2b
+      mainfont: "EB Garamond"
+      mathfont: "EB Garamond"
+      sansfont: "Roboto"
+      geometry:
+      - top=2.4cm
+      - bottom=2.4cm
+      - left=2.5cm
+      - right=2.5cm
+      block-headings: false
+      cite-method: natbib
+      urlcolor: blue
+      colorlinks: true
+      fig-height: 5
+      fig-width: 8
+      number-sections: true
+      number-depth: 2
+      linestretch: 1.5
+      mermaid:
+        theme: neutral
+      knitr:
+        opts_chunk:
+          echo: false
+          warning: false
+          message: false
+      template-partials:
+        - "before-title.tex"
+        - "title.tex"
+      format-resources:
+        - horiz_azul.pdf
+        - A3P.png
+        - BR.png
+    html:
+      # define default configuration for the html version 
+      toc: true
+      mainfont: "'Libre Franklin', sans"
+      sansfont: Roboto
+      number-sections: true
+      include-in-header:
+        text: |
+          <style>@import url('https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;800&display=swap');</style>
+      theme: custom.scss
+      # Use a CSL file to style (https://www.zotero.org/styles/)
+      csl: https://www.zotero.org/styles/journal-of-institutional-and-theoretical-economics

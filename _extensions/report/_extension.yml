@@ -17,6 +17,8 @@ contributes:
       toc: false
       pdf-engine: lualatex
       pdf-standard: a-2b
+      fig-format: png
+      fig-dpi: 300
       mainfont: "EB Garamond"
       mathfont: "EB Garamond"
       sansfont: "Roboto"
@@ -38,6 +40,7 @@ contributes:
         theme: neutral
       knitr:
         opts_chunk:
+          dev: cairo_pdf
           echo: false
           warning: false
           message: false
@@ -45,7 +48,7 @@ contributes:
         - "before-title.tex"
         - "title.tex"
       format-resources:
-        - horiz_azul.pdf
+        - horiz_azul.png
         - A3P.png
         - BR.png
     html:
